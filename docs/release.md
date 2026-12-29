@@ -47,7 +47,7 @@ You can edit all of it in the draft before you publish it.
 
    ```sh
    git switch main && git pull
-   make BUILD_MANUALS=n
+   make                  # with the manuals: the release archives ship them
    for v in 16-2-0 15-3-0 14-4-0; do   # the versions in versions.inc
        d=$(mktemp -d) && tar -xJf images/gcc-arm-none-eabi-$v.tar.xz -C "$d"
        tools/scripts/validate-toolchain "$d"/gcc-arm-none-eabi-$v
